@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<voters>
+  <voter>
+    <voterId>VTR-001</voterId>
+    <firstName>Murugan</firstName>
+    <lastName>Selvam</lastName>
+    <email>murugan.selvam@example.com</email>
+    <dob>1990-03-15</dob>
+    <gender>Male</gender>
+    <constituency>Chennai Central</constituency>
+    <address>12, Anna Salai, T. Nagar, Chennai - 600017</address>
+    <phone>9876543210</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-002</voterId>
+    <firstName>Kavitha</firstName>
+    <lastName>Ramasamy</lastName>
+    <email>kavitha.ramasamy@example.com</email>
+    <dob>1992-07-22</dob>
+    <gender>Female</gender>
+    <constituency>Chennai South</constituency>
+    <address>45, Adyar Main Road, Adyar, Chennai - 600020</address>
+    <phone>9876543211</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-003</voterId>
+    <firstName>Senthil</firstName>
+    <lastName>Kumar</lastName>
+    <email>senthil.kumar@example.com</email>
+    <dob>1988-11-08</dob>
+    <gender>Male</gender>
+    <constituency>Coimbatore</constituency>
+    <address>78, Avinashi Road, RS Puram, Coimbatore - 641002</address>
+    <phone>9876543212</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-004</voterId>
+    <firstName>Lakshmi</firstName>
+    <lastName>Venkatesh</lastName>
+    <email>lakshmi.venkatesh@example.com</email>
+    <dob>1995-01-30</dob>
+    <gender>Female</gender>
+    <constituency>Madurai</constituency>
+    <address>23, KK Nagar, Madurai - 625020</address>
+    <phone>9876543213</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-005</voterId>
+    <firstName>Karthik</firstName>
+    <lastName>Subramanian</lastName>
+    <email>karthik.subramanian@example.com</email>
+    <dob>1985-05-12</dob>
+    <gender>Male</gender>
+    <constituency>Trichy</constituency>
+    <address>56, Cantonment Road, Srirangam, Trichy - 620006</address>
+    <phone>9876543214</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-006</voterId>
+    <firstName>Priya</firstName>
+    <lastName>Natarajan</lastName>
+    <email>priya.natarajan@example.com</email>
+    <dob>1993-09-18</dob>
+    <gender>Female</gender>
+    <constituency>Chennai Central</constituency>
+    <address>89, Mount Road, Guindy, Chennai - 600032</address>
+    <phone>9876543215</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-007</voterId>
+    <firstName>Arun</firstName>
+    <lastName>Prakash</lastName>
+    <email>arun.prakash@example.com</email>
+    <dob>1987-12-25</dob>
+    <gender>Male</gender>
+    <constituency>Chennai South</constituency>
+    <address>34, Velachery Main Road, Velachery, Chennai - 600042</address>
+    <phone>9876543216</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-008</voterId>
+    <firstName>Deepa</firstName>
+    <lastName>Krishnan</lastName>
+    <email>deepa.krishnan@example.com</email>
+    <dob>1991-04-05</dob>
+    <gender>Female</gender>
+    <constituency>Coimbatore</constituency>
+    <address>67, Race Course Road, Coimbatore - 641018</address>
+    <phone>9876543217</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-009</voterId>
+    <firstName>Rajesh</firstName>
+    <lastName>Pandian</lastName>
+    <email>rajesh.pandian@example.com</email>
+    <dob>1989-08-14</dob>
+    <gender>Male</gender>
+    <constituency>Madurai</constituency>
+    <address>90, Goripalayam, Madurai - 625002</address>
+    <phone>9876543218</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-010</voterId>
+    <firstName>Meenakshi</firstName>
+    <lastName>Sundaram</lastName>
+    <email>meenakshi.sundaram@example.com</email>
+    <dob>1994-02-20</dob>
+    <gender>Female</gender>
+    <constituency>Trichy</constituency>
+    <address>12, Thillai Nagar, Trichy - 620018</address>
+    <phone>9876543219</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-011</voterId>
+    <firstName>Vignesh</firstName>
+    <lastName>Moorthy</lastName>
+    <email>vignesh.moorthy@example.com</email>
+    <dob>1986-06-03</dob>
+    <gender>Male</gender>
+    <constituency>Salem</constituency>
+    <address>45, Omalur Road, Salem - 636004</address>
+    <phone>9876543220</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-012</voterId>
+    <firstName>Anitha</firstName>
+    <lastName>Balasubramaniam</lastName>
+    <email>anitha.bala@example.com</email>
+    <dob>1996-10-27</dob>
+    <gender>Female</gender>
+    <constituency>Tirunelveli</constituency>
+    <address>78, Junction Road, Tirunelveli - 627001</address>
+    <phone>9876543221</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-013</voterId>
+    <firstName>Dhinesh</firstName>
+    <lastName>Rajan</lastName>
+    <email>dhinesh.rajan@example.com</email>
+    <dob>1983-03-09</dob>
+    <gender>Male</gender>
+    <constituency>Thanjavur</constituency>
+    <address>23, South Main Street, Thanjavur - 613001</address>
+    <phone>9876543222</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-014</voterId>
+    <firstName>Sangeetha</firstName>
+    <lastName>Murugesan</lastName>
+    <email>sangeetha.murugesan@example.com</email>
+    <dob>1990-07-16</dob>
+    <gender>Female</gender>
+    <constituency>Erode</constituency>
+    <address>56, Perundurai Road, Erode - 638011</address>
+    <phone>9876543223</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-015</voterId>
+    <firstName>Ganesh</firstName>
+    <lastName>Thirunavukkarasu</lastName>
+    <email>ganesh.thiru@example.com</email>
+    <dob>1992-11-01</dob>
+    <gender>Male</gender>
+    <constituency>Vellore</constituency>
+    <address>89, Officers Line, Vellore - 632001</address>
+    <phone>9876543224</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-016</voterId>
+    <firstName>Divya</firstName>
+    <lastName>Palaniswami</lastName>
+    <email>divya.palaniswami@example.com</email>
+    <dob>1997-04-23</dob>
+    <gender>Female</gender>
+    <constituency>Chennai Central</constituency>
+    <address>34, Mylapore, Chennai - 600004</address>
+    <phone>9876543225</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-017</voterId>
+    <firstName>Surya</firstName>
+    <lastName>Narayanan</lastName>
+    <email>surya.narayanan@example.com</email>
+    <dob>1984-08-30</dob>
+    <gender>Male</gender>
+    <constituency>Chennai South</constituency>
+    <address>67, OMR Road, Sholinganallur, Chennai - 600119</address>
+    <phone>9876543226</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-018</voterId>
+    <firstName>Tamilselvan</firstName>
+    <lastName>Govindaraj</lastName>
+    <email>tamilselvan.govind@example.com</email>
+    <dob>1993-01-12</dob>
+    <gender>Male</gender>
+    <constituency>Tiruppur</constituency>
+    <address>90, Avinashi Road, Tiruppur - 641602</address>
+    <phone>9876543227</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-019</voterId>
+    <firstName>Nithya</firstName>
+    <lastName>Shanmugam</lastName>
+    <email>nithya.shanmugam@example.com</email>
+    <dob>1995-05-07</dob>
+    <gender>Female</gender>
+    <constituency>Kancheepuram</constituency>
+    <address>12, Gandhi Road, Kancheepuram - 631501</address>
+    <phone>9876543228</phone>
+  </voter>
+  <voter>
+    <voterId>VTR-020</voterId>
+    <firstName>Manikandan</firstName>
+    <lastName>Periyasamy</lastName>
+    <email>manikandan.periyasamy@example.com</email>
+    <dob>1988-09-19</dob>
+    <gender>Male</gender>
+    <constituency>Dindigul</constituency>
+    <address>45, Palani Road, Dindigul - 624001</address>
+    <phone>9876543229</phone>
+  </voter>
+</voters>
